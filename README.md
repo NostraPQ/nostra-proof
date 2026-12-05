@@ -1,5 +1,7 @@
 # nostra-proof
 
+![It takes both: every Nostra payment carries two post-quantum signatures](assets/banner.jpg)
+
 A small, self-contained demonstration of how a Nostra payment is signed with two post-quantum signatures, and how the checks refuse a payment when a single bit is changed.
 
 This is a demonstration of Nostra's payment format. The Nostra testnet is not open yet.
