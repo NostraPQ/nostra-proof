@@ -1,0 +1,20 @@
+{
+  "name": "nostra-proof",
+  "version": "1.0.0",
+  "description": "A Nostra payment signed with two post-quantum signatures (ML-DSA-65 and SLH-DSA-SHA2-128s), and the checks that refuse a tampered copy.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "Nostra",
+  "homepage": "https://nostra.sh",
+  "bin": {
+    "nostra-proof": "proof.mjs"
+  },
+  "scripts": {
+    "start": "node proof.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
