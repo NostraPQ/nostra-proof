@@ -1,10 +1,10 @@
 # nostra-proof
 
-![It takes both: every Nostra payment carries two post-quantum signatures](assets/banner.jpg)
+<p align="center"><img src="banner.png" alt="nostra-proof: two signatures on every payment, shown step by step" width="100%"></p>
 
 A small, self-contained demonstration of how a Nostra payment is signed with two post-quantum signatures, and how the checks refuse a payment when a single bit is changed.
 
-This is a demonstration of Nostra's payment format. The Nostra testnet is not open yet.
+This is a demonstration of an early version of Nostra's payment format. Payments on the live networks also sign the network's genesis id and an expiry height: see the [protocol](https://github.com/NostraPQ/nostra-chain/blob/main/docs/protocol.md).
 
 ## What it shows
 
@@ -123,7 +123,7 @@ and written as `0x` followed by 64 lowercase hex digits.
 - `proof.mjs`: the command that runs the demonstration.
 - `lib/payment.js`: the payment format, signing and checks.
 - `test/proof.test.js`: tests, run with `node --test`.
-- `vendor/`: the noble cryptography libraries this uses, copied unchanged. See `THIRD-PARTY-NOTICES.md`.
+- `vendor/`: the noble cryptography libraries this uses, copied with only the import paths changed. See `THIRD-PARTY-NOTICES.md`.
 
 ## Links
 
